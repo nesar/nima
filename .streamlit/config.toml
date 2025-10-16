@@ -1,0 +1,17 @@
+
+[server]
+enableCORS = false
+enableXsrfProtection = false
+fileWatcherType = "none"
+
+[runner]
+magicEnabled = true
+installTracker = false
+fixMatplotlib = true
+
+[theme]
+primaryColor = "#1E88E5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F7F9"
+textColor = "#31333F"
+            
